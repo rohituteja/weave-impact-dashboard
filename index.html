@@ -261,7 +261,7 @@
           <p>Each signal is normalized 0–1 against the cohort maximum (the top candidate for that signal scores 1.0), multiplied by its published weight, and summed. Every score is a transparent, additive rubric — and every number expands to the GitHub artifacts behind it.</p>
         </div>
         <div class="mcol">
-          <h3>The five signals (weights sum to 100%)</h3>
+          <h3>The 4 signals (weights sum to 100%)</h3>
           <table class="sigs"><tbody><tr><td class="sig"><span class="chip" style="background:#2563eb">Built upon</span></td><td class="wt">40%</td><td class="dsc">distinct engineers who later modified files this engineer added, within 30 days of the add (git history; shared hot paths excluded)</td></tr><tr><td class="sig"><span class="chip" style="background:#059669">Review reach</span></td><td class="wt">30%</td><td class="dsc">distinct engineers on PRs this engineer reviewed (merged, in window, up to 500 PRs)</td></tr><tr><td class="sig"><span class="chip" style="background:#d97706">Durability</span></td><td class="wt">15%</td><td class="dsc">share of files this engineer added that are still present at HEAD (needs &gt;= 5 added files, otherwise excluded and renormalized)</td></tr><tr><td class="sig"><span class="chip" style="background:#7c3aed">Simplification</span></td><td class="wt">15%</td><td class="dsc">net lines removed in small hand-written PRs (&lt;= 20 files, no generated/dependency titles), capped at 500 lines per PR</td></tr></tbody></table>
         </div>
         <div class="mcol">
